@@ -27,7 +27,6 @@ Local observability over Claude Code history: what was done, where the tokens we
 ### Also on the bench
 
 - **[third-shift](https://github.com/dempseydata/third-shift)**: an unattended software factory for Claude Code that works agent-ready tickets, verifies each one, and leaves a handover.
-- **[explainer](https://github.com/dempseydata/explainer)**: turns a conversation about a process into a short animated flowchart, from a source-cited script.
 - **[mp-night-shift](https://github.com/dempseydata/dempsey-skills/tree/main/skills/mp-night-shift)**: a Claude Code skill that turns an agreed spec into committed, reviewed code while you're away. Built for [Matt Pocock's skills](https://github.com/mattpocock/skills).
 - **[brainstorm](https://github.com/dempseydata/dempsey-skills/tree/main/skills/brainstorm)**: a Claude Code skill for divergent thinking on an idea, with a catalog of 108 techniques. Adapted from [BMad's brainstorming skill](https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite).
 

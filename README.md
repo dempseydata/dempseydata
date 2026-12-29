@@ -1,28 +1,34 @@
-Product leader who keeps landing in orgs where the product practice needs evolving, or building it from scratch. I've worked at companies of every size, from Series A startups to Netflix, Capital One and Amazon: 12 years as a dedicated PM, after several years of business intelligence and analytics at scale.
+<img src="assets/hero.jpg" width="100%" alt="Andrew Dempsey. Drop me anywhere. I'll get curious, adapt fast, and figure it out.">
 
-My domains range from cloud infrastructure security and account-based marketing to epidemic-risk analytics, and now applied AI. I get thrown into domains I don't know yet and figure them out fast, becoming the primary point of contact for my product or platform. I might not know the specific answer, but I'll know who does.
+Product leader who keeps landing in orgs where the product practice needs evolving, or building from scratch. I've spent 12 years as a dedicated PM, after several years of business intelligence and analytics at scale, in companies from Series A startups to Netflix, Capital One and Amazon.
 
-## Superpowers
+I get thrown into domains I don't know yet and figure them out fast. I might not know the specific answer, but I'll know who does.
 
-![Curiosity](https://img.shields.io/badge/Curiosity-D32F2F?style=flat&logoColor=white)
-![Turning ambiguity into a shippable roadmap](https://img.shields.io/badge/Turning%20ambiguity%20into%20a%20shippable%20roadmap-1565C0?style=flat&logoColor=white)
-![Building PM practice and teams from zero](https://img.shields.io/badge/Building%20PM%20practice%20%26%20teams%20from%20zero-D32F2F?style=flat&logoColor=white)
-![Ramping into unfamiliar domains fast](https://img.shields.io/badge/Ramping%20into%20unfamiliar%20domains%20fast-1565C0?style=flat&logoColor=white)
-![Cross-functional alignment in complex orgs](https://img.shields.io/badge/Cross--functional%20alignment%20in%20complex%20orgs-D32F2F?style=flat&logoColor=white)
-![Applied AI product development](https://img.shields.io/badge/Applied%20AI%20product%20development-1565C0?style=flat&logoColor=white)
+## The domain changes, the pattern doesn't
+
+| Where, and the domain | What I did there |
+| :-- | :-- |
+| **Booz Allen Hamilton**, for ARPA-H<br>Federal health research | Took a conversational AI and agentic workflow platform from pre-launch to general availability in 3 months |
+| **Madison Logic**<br>Account-based marketing | Rebuilt trust in the product roadmap and made delivery reliable again |
+| **Capital One**<br>Cloud infrastructure security | Built the product practice from scratch in an engineering-led group, growing it from 3 to 12 PMs |
+| **Metabiota**<br>Livestock supply chains | First product hire; created a new product niche in supply chain analytics, grounded in field research |
+| **Netflix**<br>Enterprise analytics | Led analytics modernization during the streaming scale-up, with self-service adoption up 5x |
 
 ## Currently building
 
 These repos are my play area: curiosity projects, me geeking out, and learning by building. Maybe someone finds them useful, maybe not.
 
-- [hindsight](https://github.com/dempseydata/hindsight): local observability over Claude Code history, covering what was done, where the tokens went, and how the process ran.
-- [third-shift](https://github.com/dempseydata/third-shift): an unattended software factory for Claude Code that works agent-ready tickets, verifies each one, and leaves a handover.
-- [dempsey-skills](https://github.com/dempseydata/dempsey-skills): Claude Code skills, including `security-preflight`, a pre-deploy security check for solo-built projects.
+### [hindsight](https://github.com/dempseydata/hindsight)
 
-## Some of the organizations I've worked with
+Local observability over Claude Code history: what was done, where the tokens went, and how the process ran.
 
-![Netflix](https://img.shields.io/badge/Netflix-E50914?style=flat&logo=netflix&logoColor=white)
-![Capital One](https://img.shields.io/badge/Capital%20One-004977?style=flat&logoColor=white)
-![Amazon](https://img.shields.io/badge/Amazon-FF9900?style=flat&logoColor=white)
-![Booz Allen Hamilton](https://img.shields.io/badge/Booz%20Allen%20Hamilton-041E42?style=flat&logoColor=white)
-![ARPA-H](https://img.shields.io/badge/ARPA--H-005EA2?style=flat&logoColor=white)
+<a href="https://github.com/dempseydata/hindsight"><img src="https://raw.githubusercontent.com/dempseydata/hindsight/master/docs/screenshots/what.png" width="100%" alt="The hindsight dashboard: a sessions-per-day heatmap, key figures, and a ledger of what each session did and decided"></a>
+
+### Also on the bench
+
+- **[third-shift](https://github.com/dempseydata/third-shift)**: an unattended software factory for Claude Code that works agent-ready tickets, verifies each one, and leaves a handover.
+- **[explainer](https://github.com/dempseydata/explainer)**: turns a conversation about a process into a short animated flowchart, from a source-cited script.
+- **[mp-night-shift](https://github.com/dempseydata/dempsey-skills/tree/main/skills/mp-night-shift)**: a Claude Code skill that turns an agreed spec into committed, reviewed code while you're away. Built for [Matt Pocock's skills](https://github.com/mattpocock/skills).
+- **[brainstorm](https://github.com/dempseydata/dempsey-skills/tree/main/skills/brainstorm)**: a Claude Code skill for divergent thinking on an idea, with a catalog of 108 techniques. Adapted from [BMad's brainstorming skill](https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite).
+
+<sub>Hero inspired by designs on <a href="https://www.vecteezy.com">Vecteezy.com</a>.</sub>
